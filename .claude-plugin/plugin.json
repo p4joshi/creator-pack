@@ -1,0 +1,10 @@
+{
+  "name": "creator-pack",
+  "description": "Instagram and YouTube content skills: hooks, short-form scripts, captions, titles, carousels, stories, long-form outlines, engagement replies, research, planning and analytics review. Skills only, no hooks, no MCP servers, offline stdlib-only helper scripts.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Prashant Joshi"
+  },
+  "license": "MIT",
+  "keywords": ["instagram", "youtube", "reels", "shorts", "content", "captions", "scripts"]
+}

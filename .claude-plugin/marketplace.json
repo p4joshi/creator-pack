@@ -1,0 +1,15 @@
+{
+  "name": "creator-pack",
+  "description": "Prashant Joshi's Instagram + YouTube creator skills",
+  "owner": {
+    "name": "Prashant Joshi"
+  },
+  "plugins": [
+    {
+      "name": "creator-pack",
+      "description": "Instagram and YouTube content skills with offline, stdlib-only helper scripts.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

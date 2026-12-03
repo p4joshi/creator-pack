@@ -1,0 +1,22 @@
+{
+  "_note": "Platform limits change. These are defaults the scripts use; edit them here if a platform changes its rules. Last reviewed 2026-12.",
+  "instagram": {
+    "caption_max_chars": 2200,
+    "caption_visible_chars": 125,
+    "hashtags_max": 30,
+    "hashtags_suggested_max": 5,
+    "bio_max_chars": 150,
+    "reel_max_seconds": 180
+  },
+  "youtube": {
+    "title_max_chars": 100,
+    "title_visible_chars": 60,
+    "description_max_chars": 5000,
+    "description_visible_chars": 150,
+    "tags_total_max_chars": 500,
+    "short_max_seconds": 180
+  },
+  "speech": {
+    "words_per_second_default": 2.6
+  }
+}
